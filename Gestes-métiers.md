@@ -6,6 +6,9 @@ Create a new GamesList
 
 Visualize GamesList
 
+update gamesList by changing his name, adding games or removing games
+
+delete gamesList
 
 
 
