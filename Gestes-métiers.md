@@ -8,7 +8,13 @@ Visualize GamesList
 
 update gamesList by changing his name, adding games or removing games
 
+Features to add :
+
 delete gamesList
+
+Share gameList
+
+account
 
 
 
